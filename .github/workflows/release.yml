@@ -31,7 +31,7 @@ jobs:
 
       - name: Configure Datadog Test Optimization
         if: env.DD_API_KEY != ''
-        uses: datadog/test-visibility-github-action@a54a0fcaa68eb12e11e47b5d379f3e9bd785e4a2 # v3.5.0
+        uses: datadog/test-visibility-github-action@84bb43cbbe2f35bfbb4e696d0c77344ea8623793 # v3.6.0
         with:
           languages: go
           api_key: ${{ env.DD_API_KEY }}
